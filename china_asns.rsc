@@ -50,9 +50,9 @@ add list=CHINA_ASNS range=209294
 add list=CHINA_ASNS range=59045
 add list=CHINA_ASNS range=59019
 add list=CHINA_ASNS range=24151
-add list=CHINA_ASNS range=218985
 add list=CHINA_ASNS range=10212
 add list=CHINA_ASNS range=24138
+add list=CHINA_ASNS range=218985
 add list=CHINA_ASNS range=136958
 add list=CHINA_ASNS range=38283
 add list=CHINA_ASNS range=24489
@@ -65,7 +65,6 @@ add list=CHINA_ASNS range=212532
 add list=CHINA_ASNS range=154648
 add list=CHINA_ASNS range=139138
 add list=CHINA_ASNS range=137735
-add list=CHINA_ASNS range=133478
 add list=CHINA_ASNS range=9814
 add list=CHINA_ASNS range=9809
 add list=CHINA_ASNS range=63648
@@ -120,6 +119,7 @@ add list=CHINA_ASNS range=140726
 add list=CHINA_ASNS range=139721
 add list=CHINA_ASNS range=137746
 add list=CHINA_ASNS range=136180
+add list=CHINA_ASNS range=133478
 add list=CHINA_ASNS range=131574
 add list=CHINA_ASNS range=63701
 add list=CHINA_ASNS range=63641
@@ -190,7 +190,6 @@ add list=CHINA_ASNS range=63617
 add list=CHINA_ASNS range=63581
 add list=CHINA_ASNS range=63570
 add list=CHINA_ASNS range=63548
-add list=CHINA_ASNS range=59077
 add list=CHINA_ASNS range=59073
 add list=CHINA_ASNS range=59068
 add list=CHINA_ASNS range=59029
@@ -245,7 +244,6 @@ add list=CHINA_ASNS range=151302
 add list=CHINA_ASNS range=150166
 add list=CHINA_ASNS range=149511
 add list=CHINA_ASNS range=148981
-add list=CHINA_ASNS range=146842
 add list=CHINA_ASNS range=146817
 add list=CHINA_ASNS range=146814
 add list=CHINA_ASNS range=146812
@@ -296,6 +294,7 @@ add list=CHINA_ASNS range=63695
 add list=CHINA_ASNS range=63603
 add list=CHINA_ASNS range=63593
 add list=CHINA_ASNS range=63580
+add list=CHINA_ASNS range=59077
 add list=CHINA_ASNS range=59049
 add list=CHINA_ASNS range=59048
 add list=CHINA_ASNS range=59043
@@ -355,11 +354,11 @@ add list=CHINA_ASNS range=153376
 add list=CHINA_ASNS range=152920
 add list=CHINA_ASNS range=152186
 add list=CHINA_ASNS range=151823
-add list=CHINA_ASNS range=151490
 add list=CHINA_ASNS range=151331
 add list=CHINA_ASNS range=151263
 add list=CHINA_ASNS range=151247
 add list=CHINA_ASNS range=151245
+add list=CHINA_ASNS range=151232
 add list=CHINA_ASNS range=151231
 add list=CHINA_ASNS range=151058
 add list=CHINA_ASNS range=150173
@@ -371,6 +370,7 @@ add list=CHINA_ASNS range=149178
 add list=CHINA_ASNS range=148969
 add list=CHINA_ASNS range=147038
 add list=CHINA_ASNS range=146966
+add list=CHINA_ASNS range=146842
 add list=CHINA_ASNS range=146841
 add list=CHINA_ASNS range=146835
 add list=CHINA_ASNS range=146822
@@ -600,6 +600,7 @@ add list=CHINA_ASNS range=152711
 add list=CHINA_ASNS range=152120
 add list=CHINA_ASNS range=151951
 add list=CHINA_ASNS range=151673
+add list=CHINA_ASNS range=151490
 add list=CHINA_ASNS range=151464
 add list=CHINA_ASNS range=151311
 add list=CHINA_ASNS range=151296
@@ -610,7 +611,6 @@ add list=CHINA_ASNS range=151264
 add list=CHINA_ASNS range=151257
 add list=CHINA_ASNS range=151253
 add list=CHINA_ASNS range=151243
-add list=CHINA_ASNS range=151232
 add list=CHINA_ASNS range=151229
 add list=CHINA_ASNS range=151185
 add list=CHINA_ASNS range=150374
@@ -768,6 +768,7 @@ add list=CHINA_ASNS range=217954
 add list=CHINA_ASNS range=217946
 add list=CHINA_ASNS range=217907
 add list=CHINA_ASNS range=217849
+add list=CHINA_ASNS range=217748
 add list=CHINA_ASNS range=216299
 add list=CHINA_ASNS range=216173
 add list=CHINA_ASNS range=216100
